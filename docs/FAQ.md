@@ -30,7 +30,7 @@ Screen Recording, the first time you record or take a screenshot; Microphone and
 
 **Does it send anything over the network?**
 
-No. It contains no networking code. (Speech captions use macOS's on-device recognizer; macOS may download a language pack once.) Check with `codesign -d --entitlements - "/Applications/Zyvor Capture.app"`. It is not sandboxed.
+No. It contains no networking code. (Speech captions use macOS's on-device recognizer; macOS may download a language pack once.) Check with `codesign -d --entitlements - /Applications/ZyvorCapture.app`. It is not sandboxed.
 
 **Is there a trial?**
 
