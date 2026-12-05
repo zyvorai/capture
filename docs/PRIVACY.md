@@ -3,7 +3,7 @@
 - **No network.** Zyvor Capture contains no networking code. Its special entitlements are the microphone (`com.apple.security.device.audio-input`) and the camera (`com.apple.security.device.camera`). It is **not** sandboxed. Verify:
 
 ```
-codesign -d --entitlements - "/Applications/Zyvor Capture.app"
+codesign -d --entitlements - /Applications/ZyvorCapture.app
 ```
 
 - **What it records.** Only what you point it at: a display, window or area, plus system audio and the microphone if you turn them on. Files are written to the folder you choose and go nowhere else.

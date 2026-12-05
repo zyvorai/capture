@@ -48,7 +48,7 @@ Record your screen, trim and tidy the video, and edit screenshots and photos, al
 
 ## Privacy and security
 
-- **No network.** Zyvor Capture contains no networking code, and its special entitlements are the microphone and camera (`com.apple.security.device.audio-input`, `com.apple.security.device.camera`). Verify: `codesign -d --entitlements - "/Applications/Zyvor Capture.app"`. It is not sandboxed.
+- **No network.** Zyvor Capture contains no networking code, and its special entitlements are the microphone and camera (`com.apple.security.device.audio-input`, `com.apple.security.device.camera`). Verify: `codesign -d --entitlements - /Applications/ZyvorCapture.app`. It is not sandboxed.
 - Screen Recording is asked when you first record or take a screenshot; Microphone and Camera only if you turn them on. Speech captions use macOS's on-device recognizer (macOS may download a language pack once).
 - It does not log keystrokes. Pointer positions and clicks are saved only beside your recordings, and you can delete that file.
 

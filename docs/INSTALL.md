@@ -15,7 +15,7 @@ SHA-256 of this release: `6ce54baeed2297c520729ce83b9facbb6d61a3f941387318c8f2a3
 
 ## 2. Install
 
-Open the DMG, drag **Zyvor Capture** to Applications and open it. A Welcome window explains each permission before anything is requested.
+Open the DMG, drag **ZyvorCapture** to Applications and open it. To upgrade, quit the app and replace it; recordings and settings stay. A Welcome window explains each permission before anything is requested.
 
 ## 3. Trial key
 
@@ -37,4 +37,13 @@ Recordings are saved in your Movies folder unless you choose another folder. A r
 
 ## Uninstall
 
-Quit Zyvor Capture and delete it from Applications. Your recordings stay where you saved them.
+Quit Zyvor Capture and move **ZyvorCapture** from Applications to the Trash. Your recordings stay where you saved them.
+
+To remove everything else the app keeps, delete:
+
+- `~/Library/Application Support/Zyvor Capture` (export history and saved presets)
+- `~/Library/Caches/ZyvorCapture` (thumbnails)
+- `~/Library/Preferences/dev.zyvor.capture.plist` (settings)
+- the licence key item in Keychain Access, if you entered a key
+
+You can also remove Zyvor Capture from the lists under **System Settings > Privacy & Security**.
