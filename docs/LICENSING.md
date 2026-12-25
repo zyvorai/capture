@@ -1,5 +1,7 @@
 # Trial and licence
 
+> **Free, with no order** ([Free Use Addendum](https://github.com/zyvorai/capture/blob/main/FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes for your own internal operations, production included. Where this page says a paid order or licence is needed, it means use beyond these grants.
+
 - **No key:** everything works; the status line says so.
 - **Trial key:** the status line shows the days left.
 - **Expired or invalid key:** the status line says so and the app still works.
@@ -17,4 +19,4 @@ Zyvor Capture is a paid app. For the price and to buy, see [zyvor.dev/pricing](h
 
 ## Terms
 
-Licensed under the Zyvor Production Licence v2.0 (see `LICENSE`): non-production use is free; production use requires a paid commercial licence from Zyvor AI Labs Private Limited. The source code is private; this repository holds documentation and the website.
+Licensed under the Zyvor Production Licence v2.0 (see `LICENSE`): non-production use is free; production use beyond 3 nodes (see the [Free Use Addendum](https://github.com/zyvorai/capture/blob/main/FREE-USE-ADDENDUM.md)) requires a paid commercial licence from Zyvor AI Labs Private Limited. The source code is private; this repository holds documentation and the website.
