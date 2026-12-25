@@ -1,5 +1,25 @@
 # Changelog
 
+## v0.6.3 - 2026-12-06
+
+- Fix: double-clicking a video or picture, or choosing Open With, while Zyvor Capture was closed started the app but showed no editor. It now opens the editor with the file.
+
+## v0.6.2 - 2026-12-06
+
+- Fix: videos and pictures sent to the app from Finder (double-click, Open With, drop on the Dock icon) are now opened in the editor. Before, they were ignored, and Finder did not offer Zyvor Capture for these files.
+- A Dock menu with Start or Stop Recording, Take Screenshot, Pick Colour… and Open File….
+- Pick Colour…: use the system eyedropper on anything on screen and copy its hex value. It is in the menu bar and the Dock menu.
+
+## v0.6.1 - 2026-12-06
+
+- Opening a video no longer aborts the app.
+- Exports keep video colours and stay under the size limit.
+- Changing the speed of a video no longer makes the export fail.
+- GIF export now applies your edits; picture exports (frame, contact sheet, frame folder) follow the edits too, and frame folders stay out of the library.
+- Two preview hangs are fixed.
+- The photo editor no longer overflows the window, and there is a way back to the library.
+- The Help menu no longer says help is unavailable.
+
 ## v0.6.0 - 2026-11-24
 
 - **Overlays:** title cards and lower thirds, intro and outro cards, a progress bar and step timer, logos, emoji stickers, crop and rotate, auto-reframe to vertical or square that follows your pointer, freeze frame, reverse, eased speed changes and picture-in-picture. The editor's player does not show them; use "Preview this frame" or export.
