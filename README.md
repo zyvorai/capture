@@ -2,6 +2,8 @@
 
 <img src="docs/assets/hero.svg" width="100%" alt="Zyvor Capture: record your screen, then edit it. A menu-bar app for macOS.">
 
+<p align="center"><b>Record, cut, zoom, caption and redact, all in one menu-bar app that contains no networking code.</b></p>
+
 [![Release](https://img.shields.io/github/v/release/zyvorai/capture?label=release&color=0071e3)](https://github.com/zyvorai/capture/releases)
 [![License: Zyvor Production Licence v2.0](https://img.shields.io/badge/license-Zyvor_Production_Licence_v2.0-0071e3)](LICENSE)
 
@@ -21,15 +23,58 @@ You do not need a key to use the app. For a free 30-day trial key write to sales
 
 ## What you get
 
-| Feature | What it does |
-|---|---|
-| **Record** | A display, one window or an area, with optional system audio and microphone, a countdown and a hotkey. Screenshots too. |
-| **Timeline editing** | Zoom, caption, cut and slow-motion blocks on lanes under the video. |
-| **Webcam and captions** | Your camera as a bubble, joined clips with transitions, captions typed, from SRT or from speech on this Mac. |
-| **Smart edit** | Speed up or cut idle time and zoom in on clicks. Hides emails, keys and card numbers found by on-device text recognition; it is a helper, so check before you share. |
-| **Trim and export** | MP4 or animated GIF at 1080p, 720p or 480p, or just the sound. |
-| **Photo editor** | Crop, adjust, annotate, redact, cut out the subject and beautify. Export PNG, JPEG or HEIC. |
-| **No network** | The app contains no networking code. It is not sandboxed. [Privacy](docs/PRIVACY.md) |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Record**<br>
+A display, one window or an area, with optional system audio and microphone, a countdown and a hotkey. Screenshots too.
+
+</td>
+<td width="50%" valign="top">
+
+**Timeline editing**<br>
+Zoom, caption, cut and slow-motion blocks on lanes under the video.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Webcam and captions**<br>
+Your camera as a bubble, joined clips with transitions, captions typed, from SRT or from speech on this Mac.
+
+</td>
+<td width="50%" valign="top">
+
+**Smart edit**<br>
+Speed up or cut idle time and zoom in on clicks. Hides emails, keys and card numbers found by on-device text recognition; it is a helper, so check before you share.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Trim and export**<br>
+MP4 or animated GIF at 1080p, 720p or 480p, or just the sound.
+
+</td>
+<td width="50%" valign="top">
+
+**Photo editor**<br>
+Crop, adjust, annotate, redact, cut out the subject and beautify. Export PNG, JPEG or HEIC.
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+**No network**<br>
+The app contains no networking code. It is not sandboxed. [Privacy](docs/PRIVACY.md)
+
+</td>
+</tr>
+</table>
 
 ## Limits
 
