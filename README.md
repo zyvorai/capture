@@ -49,7 +49,7 @@ You do not need a key to use the app. For a free 30-day trial key write to sales
 
 ## Trial and licence
 
-30-day trial key: sales@zyvor.dev. Without a key, or after a trial, no data is lost and the app keeps working; a commercial license is required for production use. Licensed under the [Zyvor Production Licence v2.0](LICENSE); see [NOTICE](NOTICE) and [docs/LICENSING.md](docs/LICENSING.md).
+30-day trial key: sales@zyvor.dev. Without a key, or after a trial, no data is lost and the app keeps working; up to 3 devices are free for your own internal operations, production included, under the [Free Use Addendum](FREE-USE-ADDENDUM.md); other production use needs a commercial license. Licensed under the [Zyvor Production Licence v2.0](LICENSE); see [NOTICE](NOTICE) and [docs/LICENSING.md](docs/LICENSING.md).
 
 **The Zyvor Capture source code is private.** This repository holds documentation and the website.
 
