@@ -13,6 +13,8 @@
 
 <a id="get-it"></a>
 
+> **Mac App Store:** *Zyvor Capture* has been submitted to Apple and is awaiting review, so it is not available there yet. The store edition has its own [privacy policy](https://zyvorai.github.io/capture/privacy.html).
+
 ## Quickstart
 
 1. Download the DMG from the [latest release](https://github.com/zyvorai/capture/releases/latest). It is Developer ID signed and notarized, and needs macOS 27 or later on Apple silicon.
