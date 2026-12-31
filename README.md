@@ -78,6 +78,14 @@ The app contains no networking code. It is not sandboxed. [Privacy](docs/PRIVACY
 </tr>
 </table>
 
+## Coming in the next version
+
+These are not released yet: they are not in the current download or in the Mac App Store submission that is awaiting review.
+
+- **Find it faster.** Filter the library to today, the last 7 days or the last 30 days, and keep favourites at the top. When a filter leaves nothing to show, one button shows everything again.
+- **Quick copy.** Copy a picture itself, the text in a picture (read on your Mac), or the paths of the selected files.
+- **More in the menu bar.** Pause and resume a recording, see how much is new today and how big the library is, open favourites, and copy the text from your latest picture.
+
 ## Limits
 
 - Early release: beyond its automated tests, the real screen capture, the permission prompts, the webcam, the custom cursor, speech recognition, dragging on the timeline, VoiceOver and a clean-Mac install have not been tested by us.
