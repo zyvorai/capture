@@ -11,7 +11,7 @@ shasum -a 256 -c ZyvorCapture-0.6.3.dmg.sha256
 xcrun stapler validate ZyvorCapture-0.6.3.dmg
 ```
 
-SHA-256 of this release: `6ce54baeed2297c520729ce83b9facbb6d61a3f941387318c8f2a342d2a052d1`.
+SHA-256 of this release: `a600d6c6dab4e29114e8472f3f4e1acb4ec1917d6d237d97ab17c24cbf4bc0df`.
 
 ## 2. Install
 
