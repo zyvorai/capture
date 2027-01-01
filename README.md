@@ -103,7 +103,7 @@ These are not released yet: they are not in the current download or in the Mac A
 
 **The Zyvor Capture source code is private.** This repository holds documentation and the website.
 
-Copyright © 2026 Zyvor AI Labs Private Limited · [zyvor.dev](https://zyvor.dev)
+Copyright © 2027 Zyvor AI Labs Private Limited · [zyvor.dev](https://zyvor.dev)
 
 ## Licence
 
